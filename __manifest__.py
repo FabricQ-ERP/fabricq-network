@@ -1,0 +1,16 @@
+{'name': 'FabricQ: Tīkls un objekti',
+ 'summary': 'Water and sewer network objects: hierarchy, linear assets and properties',
+ 'description': 'Ūdensvada un kanalizācijas tīkla objektu hierarhija: stacijas, rezervuāri, cauruļvadu posmi '
+                '(lineārie aktīvi), akas, hidranti un nekustamie īpašumi, sasaistīti ar iekārtām un apkopi.',
+ 'version': '20.0.0.1.0',
+ 'category': 'FabricQ',
+ 'author': 'FabricQ',
+ 'website': 'https://github.com/FabricQ-ERP/fabricq-network',
+ 'license': 'LGPL-3',
+ 'depends': ['maintenance', 'fabricq_suite'],
+ 'data': ['security/ir.access.csv',
+          'views/network_object_views.xml',
+          'views/menus.xml',
+          'data/sample_data.xml'],
+ 'installable': True,
+ 'application': False}

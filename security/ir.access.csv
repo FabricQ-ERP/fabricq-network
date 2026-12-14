@@ -1,0 +1,2 @@
+id,name,model_id,group_id/id,operation,domain
+access_fabricq_network_object,fabricq.network.object,fabricq.network.object,base.group_user,crud,

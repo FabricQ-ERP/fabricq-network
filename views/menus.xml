@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="fabricq_suite.menu_network" model="ir.ui.menu">
+        <field name="action" ref="fabricq_network_object_action"/>
+    </record>
+    <menuitem id="menu_fabricq_network_object" name="Tīkla objekti" parent="fabricq_suite.menu_network" action="fabricq_network_object_action" sequence="10"/>
+</odoo>
